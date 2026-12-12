@@ -1,0 +1,599 @@
+{
+ "photos": {
+  "120": {
+   "base": "maison-pierre-guerande-01-sejour",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "119": {
+   "base": "maison-pierre-guerande-02-sejour",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "115": {
+   "base": "maison-pierre-guerande-03-sejour",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "121": {
+   "base": "maison-pierre-guerande-04-salle-a-manger",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "116": {
+   "base": "maison-pierre-guerande-05-sejour",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "123": {
+   "base": "maison-pierre-guerande-06-cuisine",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "122": {
+   "base": "maison-pierre-guerande-07-veranda",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "118": {
+   "base": "maison-pierre-guerande-08-chambre-rdc",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "117": {
+   "base": "maison-pierre-guerande-09-chambre-rdc",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "124": {
+   "base": "maison-pierre-guerande-10-salle-d-eau-rdc",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "127": {
+   "base": "maison-pierre-guerande-12-chambre-etage",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "126": {
+   "base": "maison-pierre-guerande-13-salle-d-eau-etage",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "125": {
+   "base": "maison-pierre-guerande-11-chambre-etage",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "1201": {
+   "base": "maison-pierre-guerande-17-facade",
+   "l": 2000,
+   "h": 1333,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2000
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "1104": {
+   "base": "maison-pierre-guerande-19-jardin",
+   "l": 2048,
+   "h": 1536,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2048
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "1117": {
+   "base": "maison-pierre-guerande-14-cour",
+   "l": 2048,
+   "h": 1536,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2048
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "1120": {
+   "base": "maison-pierre-guerande-15-stationnement",
+   "l": 2048,
+   "h": 1536,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2048
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "1102": {
+   "base": "maison-pierre-guerande-18-jardin",
+   "l": 2048,
+   "h": 1536,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2048
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  }
+ },
+ "plans": {
+  "rdc": {
+   "base": "plan-rdc",
+   "l": 2512,
+   "h": 1881,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "etage": {
+   "base": "plan-etage",
+   "l": 1937,
+   "h": 1278,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    1937
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "exterieur": {
+   "base": "plan-exterieur",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "jardin": {
+   "base": "plan-jardin",
+   "l": 3000,
+   "h": 2000,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "rdc_2d": {
+   "base": "plan-rdc-2d",
+   "l": 3000,
+   "h": 2113,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    2400
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  },
+  "etage_2d": {
+   "base": "plan-etage-2d",
+   "l": 1992,
+   "h": 1476,
+   "largeurs": [
+    240,
+    800,
+    1600,
+    1992
+   ],
+   "repli": [
+    240,
+    800,
+    1600
+   ]
+  }
+ },
+ "illustrations": {
+  "cadastre-1819": {
+   "l": 768,
+   "h": 768,
+   "largeurs": [
+    384,
+    768
+   ],
+   "repli": [
+    384,
+    768
+   ],
+   "base": "cadastre-1819"
+  },
+  "chantier-assainissement": {
+   "base": "chantier-assainissement",
+   "l": 1392,
+   "h": 737,
+   "largeurs": [
+    800,
+    1392
+   ],
+   "repli": [
+    800,
+    1392
+   ]
+  },
+  "chantier-sejour": {
+   "base": "chantier-sejour",
+   "l": 1024,
+   "h": 737,
+   "largeurs": [
+    800,
+    1024
+   ],
+   "repli": [
+    800,
+    1024
+   ]
+  },
+  "chantier-cuisine": {
+   "base": "chantier-cuisine",
+   "l": 2040,
+   "h": 1530,
+   "largeurs": [
+    800,
+    1600
+   ],
+   "repli": [
+    800,
+    1600
+   ]
+  },
+  "lieu-baie-de-la-baule": {
+   "base": "lieu-baie-de-la-baule",
+   "l": 2400,
+   "h": 1081,
+   "largeurs": [
+    800,
+    1600
+   ],
+   "repli": [
+    800,
+    1600
+   ]
+  },
+  "lieu-porte-saint-michel": {
+   "base": "lieu-porte-saint-michel",
+   "l": 2400,
+   "h": 1924,
+   "largeurs": [
+    800,
+    1600
+   ],
+   "repli": [
+    800,
+    1600
+   ]
+  },
+  "lieu-villa-rose-de-mer": {
+   "base": "lieu-villa-rose-de-mer",
+   "l": 2400,
+   "h": 1607,
+   "largeurs": [
+    800,
+    1600
+   ],
+   "repli": [
+    800,
+    1600
+   ]
+  },
+  "lieu-tas-de-sel": {
+   "base": "lieu-tas-de-sel",
+   "l": 2400,
+   "h": 1600,
+   "largeurs": [
+    800,
+    1600
+   ],
+   "repli": [
+    800,
+    1600
+   ]
+  },
+  "lieu-baie-sous-les-pins": {
+   "base": "lieu-baie-sous-les-pins",
+   "l": 2400,
+   "h": 1211,
+   "largeurs": [
+    800,
+    1600
+   ],
+   "repli": [
+    800,
+    1600
+   ]
+  },
+  "esquisse-architecte": {
+   "base": "esquisse-architecte",
+   "l": 1053,
+   "h": 764,
+   "largeurs": [
+    800,
+    1053
+   ],
+   "repli": [
+    800,
+    1053
+   ]
+  },
+  "portrait-olivier": {
+   "base": "portrait-olivier",
+   "l": 440,
+   "h": 440,
+   "largeurs": [
+    160,
+    320,
+    440
+   ],
+   "repli": [
+    160,
+    320,
+    440
+   ]
+  }
+ },
+ "og": "Home staging 119 - séjour.jpg",
+ "carte": {
+  "l": 1049,
+  "h": 992,
+  "largeurs": [
+   524,
+   1049
+  ],
+  "repli": [
+   524,
+   1049
+  ],
+  "etiquettes": [
+   {
+    "x": 0.2811,
+    "y": 0.3266,
+    "nom": "Guérande",
+    "genre": "majeure"
+   },
+   {
+    "x": 0.4711,
+    "y": 0.7154,
+    "nom": "La Baule",
+    "genre": "majeure"
+   },
+   {
+    "x": 0.2739,
+    "y": 0.8132,
+    "nom": "Le Pouliguen",
+    "genre": "ville"
+   },
+   {
+    "x": 0.7978,
+    "y": 0.9023,
+    "nom": "Pornichet",
+    "genre": "ville"
+   },
+   {
+    "x": 0.1,
+    "y": 0.5674,
+    "nom": "marais salants",
+    "genre": "nature"
+   }
+  ],
+  "point": {
+   "x": 0.2597,
+   "y": 0.086
+  },
+  "gare": {
+   "x": 0.5017,
+   "y": 0.666,
+   "nom": "TGV"
+  },
+  "base": "carte-secteur"
+ },
+ "documents": {
+  "plans": {
+   "fichier": "plans-maison-pierre-guerande.pdf",
+   "octets": 545532,
+   "pages": 2
+  }
+ }
+}
